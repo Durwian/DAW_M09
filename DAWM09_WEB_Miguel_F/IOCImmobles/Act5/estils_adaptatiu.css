@@ -1,0 +1,149 @@
+/* Estils generals per a mòbils */
+body {
+    background-color: #ffffff;
+    color: rgb(50, 48, 48);
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Header */
+header {
+    text-align: center;
+    background-color: #1daeb8;
+    color: #c3e4e7;
+    padding: 20px;
+    font-size: 24px;
+    font-weight: bold;
+    width: 100%;
+}
+
+/* Seccions */
+section {
+    width: 100%;
+    margin: 20px 0;
+}
+
+/* Paleta de colors */
+#colors {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Taula i formulari */
+table, form {
+    width: 100%;
+    margin-top: 20px;
+}
+
+/* Flexbox per a la galeria d'imatges */
+.image-gallery {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+/* Formularis i botons */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+}
+
+button, input, textarea {
+    width: 100%;
+    max-width: 300px;
+}
+
+input, textarea {
+    padding: 10px;
+    background-color: #efeded;
+    color: white;
+    border-radius: 5px;
+    border: 1px solid white;
+}
+
+/* Botó personalitzat */
+.custom-button {
+    background-color: #1daeb8;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.custom-button:hover {
+    background-color:#9fa3a1 ;
+}
+
+/* Taula */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    border: 1px solid white;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #1daeb8;
+}
+
+/* Imatges */
+.img-small {
+    width: 100px;
+}
+
+.img-medium {
+    width: 300px;
+}
+
+.img-large {
+    width: 500px;
+}
+
+/* MEDIA QUERIES */
+
+/* Pantalla de més de 600px (tabletes i pantalles petites) */
+@media (min-width: 600px) {
+    #colors {
+        flex-direction: row;
+    }
+
+    .image-gallery {
+        flex-direction: row;
+        gap: 30px;
+    }
+
+    table, form {
+        width: 80%;
+    }
+}
+
+/* Pantalla de més de 1024px (escriptori) */
+@media (min-width: 1024px) {
+    body {
+        padding: 40px;
+    }
+
+    .image-gallery {
+        gap: 50px;
+    }
+
+    table, form {
+        width: 70%;
+    }
+}

@@ -1,0 +1,131 @@
+/* Estils generals */
+body {
+    background-color: #ffffff;
+    color: rgb(44, 43, 43);
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    background-color: #09dee5;
+    padding: 20px;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+h2 {
+    color: #09dee5;
+}
+
+/* Colors de la guia d'estils */
+.color {
+    display: inline-block;
+    width: 100px;
+    height: 50px;
+    text-align: center;
+    line-height: 50px;
+    margin: 5px;
+    font-weight: bold;
+}
+
+.primary {
+    background-color: #09dee5;
+}
+
+.secondary {
+    background-color: #333;
+    border: 1px solid white;
+}
+
+.accent {
+    background-color: #7ec0c4;
+}
+
+/* Botons */
+.custom-button {
+    background-color: #09dee5;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.custom-button:hover {
+    background-color: #09dee5;
+}
+
+/* Taula */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    border: 1px solid #034346;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #09dee5;
+}
+
+/* Formulari */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+input, textarea {
+    padding: 10px;
+    border: 1px solid white;
+    background-color: #333;
+    color: white;
+    border-radius: 5px;
+}
+
+/* Imatges */
+.img-small {
+    width: 100px;
+}
+
+.img-medium {
+    width: 300px;
+}
+
+.img-large {
+    width: 500px;
+}
+.img-placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #09dee5;
+    color: rgb(255, 255, 255);
+    font-size: 14px;
+    font-weight: bold;
+    text-transform: uppercase;
+    border: 2px solid #09dee5;
+}
+
+.img-small {
+    width: 100px;
+    height: 75px;
+}
+
+.img-medium {
+    width: 300px;
+    height: 200px;
+}
+
+.img-large {
+    width: 500px;
+    height: 350px;
+}

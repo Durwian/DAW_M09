@@ -1,0 +1,113 @@
+/* Estils generals */
+body {
+    background-color: #ffffff;
+    color: rgb(67, 63, 63);
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Header */
+header {
+    text-align: center;
+    background-color: #1daeb8;
+    padding: 20px;
+    font-size: 24px;
+    font-weight: bold;
+    width: 100%;
+}
+
+/* Seccions */
+section {
+    width: 80%;
+    margin: 20px auto;
+}
+
+/* Paleta de colors */
+#colors {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+/* Taula i formulari */
+table, form {
+    width: 100%;
+    margin-top: 20px;
+}
+
+/* Flexbox per a la galeria d'imatges */
+.image-gallery {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+/* Flexbox per a botons i formulari */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: flex-start;
+}
+
+button, input, textarea {
+    width: 100%;
+    max-width: 300px;
+}
+
+input, textarea {
+    padding: 10px;
+    background-color: #333;
+    color: white;
+    border-radius: 5px;
+    border: 1px solid white;
+}
+
+/* Botó personalitzat */
+.custom-button {
+    background-color: #1daeb8;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.custom-button:hover {
+    background-color: #1daeb8;
+}
+
+/* Taula */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    border: 1px solid white;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #09dee5;
+}
+
+/* Imatges */
+.img-small {
+    width: 100px;
+}
+
+.img-medium {
+    width: 300px;
+}
+
+.img-large {
+    width: 500px;
+}
